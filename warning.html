@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Phishing Detector</title>
+
+    <link rel="stylesheet" href="warning.css">
+</head>
+
+<body>
+
+    <div class="warning-container">
+
+        <div class="warning-icon">
+            ⚠️
+        </div>
+
+        <h1 id="title">
+            Security Warning
+        </h1>
+
+        <div id="dangerText" class="danger">
+            UNSAFE WEBSITE DETECTED
+        </div>
+
+        <p class="description">
+            Our AI system has detected that this website
+            may be unsafe.
+        </p>
+
+        <div class="details">
+
+            <div class="detail-title">
+                Website
+            </div>
+
+            <div id="url" class="url">
+                Checking...
+            </div>
+
+
+            <div class="detail-title">
+                AI Risk Score
+            </div>
+
+            <div id="score" class="score">
+                0%
+            </div>
+
+
+            <div class="detail-title">
+                Threat Level
+            </div>
+
+            <div id="level" class="level">
+                UNKNOWN
+            </div>
+
+        </div>
+
+
+        <div class="warning-message">
+
+            <strong>⚠ Do not enter:</strong>
+
+            <ul>
+
+                <li>Password</li>
+
+                <li>OTP</li>
+
+                <li>Bank / Card details</li>
+
+                <li>Personal information</li>
+
+            </ul>
+
+        </div>
+
+
+        <button id="backButton">
+            ← Go Back to Safety
+        </button>
+
+
+        <button id="continueButton" class="continue">
+            Continue Anyway
+        </button>
+
+
+        <div id="voiceStatus" class="voice-status">
+            🔊 Voice warning playing...
+        </div>
+
+    </div>
+
+
+    <script src="warning.js"></script>
+
+</body>
+
+</html>

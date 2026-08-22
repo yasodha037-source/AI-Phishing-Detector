@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>AI Phishing Detector</title>
+
+    <link rel="stylesheet"
+          href="popup.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="header">
+
+        <div class="shield">
+            🛡️
+        </div>
+
+        <div>
+            <h2>AI Phishing Detector</h2>
+            <p>Deep Learning Website Security</p>
+        </div>
+
+    </div>
+
+
+    <!-- URL INPUT -->
+
+    <label>
+        Website URL
+    </label>
+
+    <input
+        type="text"
+        id="urlInput"
+        placeholder="https://example.com"
+        autocomplete="off"
+    >
+
+
+    <!-- CHECK BUTTON -->
+
+    <button
+        id="checkBtn"
+        type="button"
+    >
+        🔍 Check Website
+    </button>
+
+
+    <!-- CURRENT TAB BUTTON -->
+
+    <button
+        id="currentBtn"
+        type="button"
+        class="secondary"
+    >
+        🌐 Check Current Website
+    </button>
+
+
+    <!-- STATUS -->
+
+    <div
+        id="status"
+        class="status"
+    >
+        Ready to scan
+    </div>
+
+
+    <!-- RESULT -->
+
+    <div
+        id="result"
+        class="result hidden"
+    >
+
+        <div class="result-title">
+            Detection Result
+        </div>
+
+
+        <div class="row">
+
+            <span>Prediction</span>
+
+            <strong id="prediction">
+                -
+            </strong>
+
+        </div>
+
+
+        <div class="row">
+
+            <span>Risk Score</span>
+
+            <strong id="score">
+                -
+            </strong>
+
+        </div>
+
+
+        <div class="row">
+
+            <span>Threat Level</span>
+
+            <strong id="threat">
+                -
+            </strong>
+
+        </div>
+
+
+        <div class="row">
+
+            <span>Domain</span>
+
+            <strong
+                id="domain"
+                class="domain"
+            >
+                -
+            </strong>
+
+        </div>
+
+
+        <div
+            id="reasonsBox"
+            class="reasons hidden"
+        >
+
+            <div class="reason-title">
+                ⚠️ Detection Reasons
+            </div>
+
+            <ul id="reasons"></ul>
+
+        </div>
+
+    </div>
+
+
+    <!-- FOOTER -->
+
+    <div class="footer">
+        Powered by TensorFlow CNN
+    </div>
+
+</div>
+
+
+<script src="popup.js"></script>
+
+</body>
+
+</html>

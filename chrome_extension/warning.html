@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Security Warning</title>
+
+    <link rel="stylesheet" href="warning.css">
+</head>
+
+<body>
+
+    <div class="grid"></div>
+
+    <div class="glow glow-red"></div>
+    <div class="glow glow-blue"></div>
+
+    <main class="container">
+
+        <div class="shield">
+            ⚠
+        </div>
+
+        <div class="status">
+            ● AI SECURITY ALERT
+        </div>
+
+        <h1>
+            Potentially Unsafe Website
+        </h1>
+
+        <p class="description">
+            Our AI-powered phishing detection system
+            has detected suspicious characteristics
+            in this website.
+        </p>
+
+
+        <!-- URL -->
+
+        <section class="url-card">
+
+            <div class="section-title">
+                DETECTED WEBSITE
+            </div>
+
+            <div id="dangerUrl">
+                Loading...
+            </div>
+
+        </section>
+
+
+        <!-- SCORE -->
+
+        <section class="stats">
+
+            <div class="stat-card">
+
+                <span>
+                    PREDICTION
+                </span>
+
+                <strong id="prediction">
+                    --
+                </strong>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <span>
+                    RISK SCORE
+                </span>
+
+                <strong id="score">
+                    --
+                </strong>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <span>
+                    THREAT LEVEL
+                </span>
+
+                <strong id="threat">
+                    --
+                </strong>
+
+            </div>
+
+        </section>
+
+
+        <!-- REASONS -->
+
+        <section class="analysis">
+
+            <div class="section-title">
+                AI ANALYSIS
+            </div>
+
+            <div id="reasons">
+                Analyzing URL...
+            </div>
+
+        </section>
+
+
+        <!-- BUTTONS -->
+
+        <div class="actions">
+
+            <a
+                id="backButton"
+                class="btn safe"
+                href="#">
+
+                ← Back to Safety
+
+            </a>
+
+
+            <a
+                id="continueButton"
+                class="btn danger"
+                href="#">
+
+                Continue Anyway →
+
+            </a>
+
+        </div>
+
+
+        <p class="warning-text">
+
+            ⚠ Continuing to this website may expose
+            you to phishing or credential theft.
+
+        </p>
+
+    </main>
+
+
+    <script src="warning.js"></script>
+
+</body>
+
+</html>
